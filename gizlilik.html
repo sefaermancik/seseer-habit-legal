@@ -12,7 +12,7 @@
 
 <section class="card">
 <h1>Gizlilik Politikası</h1>
-<p class="updated">Habit by Seseer · Son güncelleme: 6 Ekim 2026</p>
+<p class="updated">Habit by Seseer · Son güncelleme: 21 Ekim 2026</p>
 
 <p>Habit by Seseer ("uygulama"), kişisel alışkanlık takibi için bir uygulamadır. Bu sayfa hangi verilerin toplandığını, nerede tutulduğunu ve bunlar üzerindeki haklarını açıklar.</p>
 
@@ -21,7 +21,6 @@
   <li><strong>Hesap bilgileri:</strong> e-posta adresin ve şifren. Şifren Supabase kimlik doğrulama servisinde yalnızca tuzlanmış karma (hash) olarak saklanır; biz düz halini hiçbir zaman görmeyiz.</li>
   <li><strong>Oluşturduklarının:</strong> alışkanlıkların (ad ve renk), yaptığın koleksiyonlar (ad, emoji, renk) ve eklediğin hazır paketler.</li>
   <li><strong>Etkinliğin:</strong> bir alışkanlığı yaptığın olarak işaretlediğin günler (seri ve istatistikleri hesaplamak için) ve 30 Günlük Challenge ilerlemen.</li>
-  <li><strong>Hatırlatıcı ayarların:</strong> her alışkanlık için seçtiğin saat ve haftanın günleri.</li>
 </ul>
 <p>Yukarıdakilerin hepsi cihazların arasında eşitlenebilmesi için hesabına bağlı tutulur.</p>
 
@@ -34,10 +33,11 @@
 
 <h2>Verilerin nerede tutulduğu</h2>
 <p>Hesap ve alışkanlık verilerin, bulut veritabanı sağlayıcımız <strong>Supabase</strong> üzerinde tutulur; Supabase bizim adımıza veri işleyen hizmet sağlayıcıdır. Veriler aktarım sırasında HTTPS ile şifrelenir. Veritabanında her satır hesabına bağlıdır; yalnızca senin oturumun kendi verilerini okuyup yazabilir (satır düzeyinde güvenlik). Altyapı sağlayıcılarımız güvenlik ve işletim amacıyla IP adresi gibi teknik sunucu kayıtları tutabilir; biz bunları seni izlemek veya profil çıkarmak için kullanmayız.</p>
-<p>Cihazında oturumun (şifreli; anahtarı iOS anahtar zincirinde tutulur) ve tercihlerin saklanır: tema, dil, haftanın ilk günü, birimler ve grupların sırası.</p>
+<p>Cihazında oturumun (şifreli; anahtarı iOS anahtar zincirinde tutulur) ve tercihlerin saklanır: tema, dil, haftanın ilk günü, birimler, günlük hatırlatıcının saati ve grupların sırası.</p>
+<p>Uygulama iyileştirmeleri (kod ve metin güncellemeleri) <strong>Expo'nun güncelleme servisi</strong> üzerinden havadan alabilir. Güncelleme kontrolünde Expo, uygulama sürümünü, platformu ve IP adresi gibi teknik istek verilerini alır; hesap ya da alışkanlık verisi gönderilmez.</p>
 
 <h2>Bildirimler</h2>
-<p>Hatırlatıcılar <strong>cihazında zamanlanır</strong> ve iOS tarafından gösterilir. Hiçbir veri bir anlık bildirim (push) servisine gönderilmez ve cihaz bildirim kimliği toplanmaz. Hatırlatıcıları istediğin zaman uygulamadan ya da iOS Ayarlar'dan kapatabilirsin.</p>
+<p>Uygulama, Profil'de seçtiğin saatte günde en fazla bir hatırlatma gönderir; her şey tamamlandıysa o gün hiç göndermez. Hatırlatıcılar <strong>cihazında zamanlanır</strong> ve iOS tarafından gösterilir. Hiçbir veri bir anlık bildirim (push) servisine gönderilmez ve cihaz bildirim kimliği toplanmaz. Hatırlatıcıları istediğin zaman uygulamadan ya da iOS Ayarlar'dan kapatabilirsin.</p>
 
 <h2>Verilerini silme</h2>
 <p>Uygulamada <strong>Profil → Hesabı Sil</strong> yolunu izle. Hesabın ve ona bağlı her şey (alışkanlıklar, koleksiyonlar, geçmiş ve challenge ilerlemesi) kalıcı olarak silinir. İşlem anında gerçekleşir ve geri alınamaz. Tek bir alışkanlığı ya da koleksiyonu da uygulamadan silebilirsin. Uygulamaya erişemiyorsan bize e-posta yaz, talebin üzerine hesabını sileriz. Sağlayıcımızın tuttuğu yedekler, silinen verileri üzerine yazılana kadar kısa bir süre barındırabilir.</p>

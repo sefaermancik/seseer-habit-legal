@@ -12,7 +12,7 @@
 
 <section class="card">
 <h1>Gizlilik Politikası</h1>
-<p class="updated">Habit by Seseer · Son güncelleme: 27 Aralık 2026</p>
+<p class="updated">Habit by Seseer · Son güncelleme: 1 Ocak 2027</p>
 
 <p>Habit by Seseer ("uygulama"), kişisel alışkanlık takibi için bir uygulamadır. Bu sayfa hangi verilerin toplandığını, nerede tutulduğunu ve bunlar üzerindeki haklarını açıklar.</p>
 
@@ -21,22 +21,22 @@
   <li><strong>Hesap bilgileri:</strong> e-posta adresin ve şifren. Şifren Supabase kimlik doğrulama servisinde yalnızca tuzlanmış karma (hash) olarak saklanır; biz düz halini hiçbir zaman görmeyiz.</li>
   <li><strong>Oluşturduklarının:</strong> alışkanlıkların (ad ve renk), yaptığın koleksiyonlar (ad, emoji, renk) ve eklediğin hazır paketler.</li>
   <li><strong>Hatırlatıcı ayarların:</strong> bir alışkanlığın kendi hatırlatıcısının açık olup olmadığı ve onun için seçtiğin saat ve haftanın günleri.</li>
-  <li><strong>Etkinliğin:</strong> bir alışkanlığı yaptığın olarak işaretlediğin günler (seri ve istatistikleri hesaplamak için) ve kendi yazdığın hedefler dahil 30 günlük meydan okumadaki seviyen ve ilerlemen.</li>
+  <li><strong>Etkinliğin:</strong> bir alışkanlığı yaptığın olarak işaretlediğin günler (seri ve istatistikleri hesaplamak için) ve kendi yazdığın hedefler dahil 30 günlük meydan okumadaki seviyen ve ilerlemen. Koşu ya da şınav gibi egzersiz alışkanlıklarını işaretlediğin günler de buna dahildir.</li>
 </ul>
 <p>Yukarıdakilerin hepsi cihazların arasında eşitlenebilmesi için hesabına bağlı tutulur.</p>
 
 <h2>Toplamadıklarımız</h2>
 <ul>
-  <li>Konum, rehber, fotoğraf, kamera, mikrofon, sağlık verisi veya biyometrik veri <strong>toplanmaz</strong>; uygulama bu izinleri istemez.</li>
-  <li>Reklam, analiz (analytics), ayrı bir çökme raporlama servisi veya izleme aracı <strong>yoktur</strong>. Seni başka uygulamalar ve siteler arasında takip etmeyiz.</li>
+  <li>Konum, rehber, fotoğraf, kamera, mikrofon, Apple Sağlık verisi veya biyometrik veri <strong>toplanmaz</strong>; uygulama bu izinleri istemez.</li>
+  <li>Reklam, analiz (analytics) aracı, ayrı bir çökme raporlama servisi veya izleme aracı <strong>yoktur</strong>. Yalnızca aşağıda anlatılan güncelleme servisi, bir güncellemeyi kaç kurulumun aldığını sayar. Seni başka uygulamalar ve siteler arasında takip etmeyiz.</li>
   <li>Verilerin üçüncü taraflara satılmaz, kiralanmaz veya kendi amaçları için paylaşılmaz.</li>
 </ul>
 
 <h2>Verilerin nerede tutulduğu</h2>
-<p>Hesap ve alışkanlık verilerin, bulut veritabanı sağlayıcımız <strong>Supabase</strong> üzerinde tutulur; Supabase bizim adımıza veri işleyen hizmet sağlayıcıdır. Veriler aktarım sırasında HTTPS ile şifrelenir. Veritabanında her satır hesabına bağlıdır; yalnızca senin oturumun kendi verilerini okuyup yazabilir (satır düzeyinde güvenlik). Altyapı sağlayıcılarımız güvenlik ve işletim amacıyla IP adresi gibi teknik sunucu kayıtları tutabilir; biz bunları seni izlemek veya profil çıkarmak için kullanmayız.</p>
+<p>Hesap ve alışkanlık verilerin, bulut veritabanı sağlayıcımız <strong>Supabase</strong> üzerinde tutulur; Supabase bizim adımıza veri işleyen hizmet sağlayıcıdır. Veriler aktarım sırasında HTTPS ile şifrelenir. Veritabanında her satır hesabına bağlıdır; yalnızca senin oturumun kendi verilerini okuyup yazabilir (satır düzeyinde güvenlik). Supabase, oturum kaydında IP adresini ve cihazla uygulamaya dair temel bilgiyi (user agent) de tutar; bu kayıt hesabına bağlıdır. Altyapı sağlayıcılarımız güvenlik ve işletim amacıyla IP adresi gibi teknik sunucu kayıtları da tutabilir; biz bunların hiçbirini seni izlemek veya profil çıkarmak için kullanmayız.</p>
 <p>Cihazında oturumun (şifreli; anahtarı iOS anahtar zincirinde tutulur) ve tercihlerin saklanır: tema, dil, haftanın ilk günü, birimler, hangi hatırlatıcıların açık olduğu ve saatleri. Bu tercihler çıkış yaptığında cihazda kalır.</p>
 <p>Uygulama hızlı ve internetsizken de açılabilsin diye alışkanlıklarının, koleksiyonlarının ve 30 günlük meydan okumanın ilerlemeleriyle birlikte bir kopyası, gruplarının sırası ve yazıp henüz başlatmadığın meydan okuma hedeflerin de cihazında tutulur. Ana ekran widget'ını eklersen bugünün kısa bir özeti (alışkanlık adların, hangilerinin tamamlandığı ve serin) yalnızca cihazında widget ile paylaşılır. Bunların hepsi, çıkış yaptığında veya hesabını sildiğinde cihazdan silinir.</p>
-<p>Uygulama iyileştirmeleri (kod ve metin güncellemeleri) <strong>Expo'nun güncelleme servisi</strong> üzerinden havadan alabilir. Güncelleme kontrolünde Expo; uygulama sürümünü, platformu, bu kurulum için oluşturulan rastgele bir kimliği (hesabına bağlı değildir) ve IP adresi gibi teknik istek verilerini alır. Uygulama açılırken çöktüyse teknik hata mesajı bir sonraki kontrolde gönderilir. Hesap ve alışkanlık verilerini bu servise göndermeyiz.</p>
+<p>Uygulama iyileştirmeleri (kod ve metin güncellemeleri) <strong>Expo'nun güncelleme servisi</strong> üzerinden havadan alabilir. Güncelleme kontrolünde Expo; uygulama sürümünü, platformu, bu kurulum için oluşturulan rastgele bir kimliği (hesabına bağlı değildir), varsa cihazında açılamayan son güncellemelerin numaralarını ve IP adresi gibi teknik istek verilerini alır. Expo bu kayıtları, bir güncellemeyi kaç kurulumun aldığını ve kaçında açılamadığını saymak için de kullanır. Uygulama açılırken çöktüyse teknik hata mesajı bir sonraki kontrolde gönderilir. Hesap ve alışkanlık verilerini bu servise göndermeyiz.</p>
 
 <h2>Bildirimler</h2>
 <p>Uygulama üç tür hatırlatma gönderebilir; hepsi isteğe bağlıdır ve hepsi senin seçtiğin saatte gelir: günlük özet (günde en fazla bir; Profil'de ayarlanır, her şey tamamlandıysa o gün gelmez); tek bir alışkanlık için hatırlatma (o alışkanlığın sayfasında, seçtiğin saat ve günlerde); ve 30 günlük meydan okumada açarsan, orada seçtiğin saatte günde bir meydan okuma hatırlatması da gönderir; o günün yığını bittiyse göndermez. Hatırlatıcılar <strong>cihazında zamanlanır</strong> ve iOS tarafından gösterilir. Hiçbir veri bir anlık bildirim (push) servisine gönderilmez ve cihaz bildirim kimliği toplanmaz. Hatırlatıcıları istediğin zaman uygulamadan ya da iOS Ayarlar'dan kapatabilirsin.</p>
